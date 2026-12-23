@@ -1,0 +1,20 @@
+{
+	"name": "accessibility-based-evaluation",
+	"version": "0.0.1",
+	"description": "Evaluating Transportation Routes Based on Accessibility",
+	"main": "app.js",
+	"scripts": {
+		"start": "node --env-file=.env app.js",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [
+		"transportation",
+		"accessibility",
+		"routes",
+		"science fair project",
+		"science fair",
+		"navigation"
+	],
+	"author": "Lavith Raj",
+	"license": "MIT"
+}
