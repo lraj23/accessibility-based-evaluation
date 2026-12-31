@@ -1,6 +1,6 @@
 {
 	"name": "accessibility-based-evaluation",
-	"version": "0.0.2",
+	"version": "0.0.3",
 	"description": "Evaluating Transportation Routes Based on Accessibility",
 	"main": "app.js",
 	"type": "module",
